@@ -17,4 +17,4 @@ Select Bridged: Connected directly to the physical network.
 5	Click OK to save your changes.
 6	Configuration example:
 
-[[https://github.com/kmullins/WorkImages/vm-net.jpg]]
+[![Ktext here](https://github.com/kmullins/WorkImages/vm-net.jpg)]]
