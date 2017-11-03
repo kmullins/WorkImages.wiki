@@ -11,12 +11,12 @@ Procedure:
 2 On the Hardware tab, select Network Adapter.
 3 Select **"Bridged: Connected directly to the physical network"**.
 
-![Image Alt](https://raw.github.com/kmullins/WorkImages/master/vm-net.jpg)
+    ![Image Alt](https://raw.github.com/kmullins/WorkImages/master/vm-net.jpg)
 
-4 Click OK to save your changes.
+4 If you use the virtual machine on a laptop or other mobile device, select **"Replicate physical network connection state."** 
+    This setting causes the IP address to be renewed when you move from one wired or wireless network to another.
 
-5 If you use the virtual machine on a laptop or other mobile device, select **"Replicate physical network connection state."**
-This setting causes the IP address to be renewed when you move from one wired or wireless network to another.
+5 Click OK to save your changes.
 
 6 Configuration example:
 
