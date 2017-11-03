@@ -19,4 +19,4 @@ Select Bridged: Connected directly to the physical network.
 ![]
 [[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
-[[https://github.com/kmullins/WorkImages/vm-net.jpg|alt=]]
+[[https://github.com/kmullins/WorkImages/vm-net.jpg]]
