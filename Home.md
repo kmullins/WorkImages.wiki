@@ -5,17 +5,21 @@ When configuring a VMware Workstation 12 for use with the i2b2-quickstart config
 
 **Configure Bridged Networking VMWare Virtual Machine**
 To configure bridged networking for a new virtual machine, select Customize Hardware when you run the New Virtual Machine wizard.
+
 Procedure:
-Select the virtual machine and select VM > Settings.
-On the Hardware tab, select Network Adapter.
-Select **Bridged: Connected directly to the physical network**.
-Click OK to save your changes.
+
+1 Select the virtual machine and select VM > Settings.
+2 On the Hardware tab, select Network Adapter.
+3 Select **Bridged: Connected directly to the physical network**.
+
 ![Image Alt](https://raw.github.com/kmullins/WorkImages/master/vm-net.jpg)
 
-If you use the virtual machine on a laptop or other mobile device, select **Replicate physical network connection state.**
+4 Click OK to save your changes.
+
+5 If you use the virtual machine on a laptop or other mobile device, select **Replicate physical network connection state.**
 This setting causes the IP address to be renewed when you move from one wired or wireless network to another.
 
 
-Configuration example:
+6 Configuration example:
 
 ![Image Alt](https://raw.github.com/kmullins/WorkImages/master/Vm-config.jpg)
